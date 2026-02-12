@@ -7,7 +7,7 @@ A professional, production-ready e-commerce application built with React featuri
 ![Playwright](https://img.shields.io/badge/Playwright-1.40-green)
 ![Tests](https://img.shields.io/badge/Tests-11%2F13%20Passing-success)
 
-[🚀 Live Demo](https://ecommerce-product-showcase-react.netlify.app)
+[🚀 Live Demo](https://statuesque-yeot-9f8495.netlify.app/))
 
 ## 📸 Screenshots
 
